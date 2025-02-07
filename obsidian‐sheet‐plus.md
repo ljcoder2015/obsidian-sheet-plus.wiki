@@ -1,4 +1,3 @@
-## obsidian-sheet-plus
 Obsidian Sheet Plus  is here to revolutionize the way you handle spreadsheets within Obsidian。
 
 Developed using the Univer framework, Obsidian Sheet Plus features a Canvas-based rendering engine and formula engine.

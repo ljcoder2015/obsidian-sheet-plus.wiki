@@ -1,3 +1,0 @@
-### Basic Features
-
-### Paid Features

@@ -19,3 +19,20 @@ eg.
 ```
 ![[Excel 2024-06-05 13.41.50.univer#Sheet1|D8:G14<1000>{html}]]
 ```
+
+## How to Embed Sheet Link
+
+1. **Select the Range**: Highlight the area of the sheet you want to embed.
+
+2. **Right-click**: Right-click on the selected range to open the context menu.
+
+3. **Generate Sheet Link**: From the context menu, select the option "Generate Sheet Link."
+
+4. **Copy to Clipboard**: After selecting this option, the link will be generated and automatically copied to your clipboard.
+
+<img width="1369" alt="image" src="https://github.com/user-attachments/assets/3fe02ae5-83c1-48c0-8374-3c533a81e4aa" />
+
+You can then paste this link wherever you need it. This allows for easy embedding of specific sheet ranges into your documents.
+
+<img width="1371" alt="image" src="https://github.com/user-attachments/assets/bb08c45b-fec0-41fd-8cfe-0409cc8d02f3" />
+

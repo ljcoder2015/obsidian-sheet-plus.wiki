@@ -36,3 +36,12 @@ You can then paste this link wherever you need it. This allows for easy embeddin
 
 <img width="1371" alt="image" src="https://github.com/user-attachments/assets/bb08c45b-fec0-41fd-8cfe-0409cc8d02f3" />
 
+## How to Embed HTML Link
+
+Similarly, by selecting the "Generate HTML Link" option from the context menu, you can create an embedded HTML link.
+
+<img width="1715" alt="image" src="https://github.com/user-attachments/assets/ddd89602-8234-46b8-b117-32a2e129d324" />
+
+Simply paste the link into the document, and the selected content will be rendered as an HTML table automatically.
+
+<img width="1723" alt="image" src="https://github.com/user-attachments/assets/48aec3a7-5822-4b94-bece-8b68dc265882" />

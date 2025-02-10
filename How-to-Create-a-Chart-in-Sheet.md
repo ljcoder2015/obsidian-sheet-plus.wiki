@@ -1,5 +1,5 @@
 
-### Chart Data Format Example
+## Chart Data Format Example
 
 Category | Value 1 | Value 2 | Value 3
 -- | -- | -- | --
@@ -14,7 +14,7 @@ The bar chart rendered based on the example data is as follows.
 
 > The first column cannot be omitted.
 
-### Steps to Create a Chart with This Data:
+## Steps to Create a Chart with This Data:
 1. **Prepare the Data**: In Sheet, organize your data in columns where each category (like months) is in the first column, and each subsequent column contains data series (like Value 1, Value 2, etc.).
 2. **Select the Data**: Highlight the entire table, including the headers.
 3. **Insert a Chart**

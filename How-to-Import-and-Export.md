@@ -1,4 +1,4 @@
-### Import
+## Import
 
 Click the import menu in the toolbar
 
@@ -8,7 +8,7 @@ Select the file to import
 
 <img width="794" alt="image" src="https://github.com/user-attachments/assets/2b51a96a-a9fd-4062-b32e-b86a2bb050e1" />
 
-### Export
+## Export
 
 Click the export menu in the toolbar
 

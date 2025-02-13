@@ -31,3 +31,18 @@ Unlock more advanced features after purchasing an authorization code
 
 - [User Guide](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/User-Guide)
 
+## Road Map
+- [x] import
+    - [x] import text
+    - [x] import image
+    - [x] import data validation
+    - [ ] import hyperlink
+- [x] export
+    - [x] export text
+    - [x] export image
+    - [x] export data validation
+    - [ ] export hyperlink
+- [ ] link obsidian file
+    - [ ] link obsidian file
+    - [ ] embed obsidian file
+- [ ] dark mode

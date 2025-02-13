@@ -1,3 +1,6 @@
+## Purchase Authorization Code
+- [Purchase Authorization Code](https://ko-fi.com/s/353d33a2dd)
+- [How to Use an Authorization Code](https://ko-fi.com/post/How-to-Use-an-Authorization-Code-S6S318IUM7)
 ## User Guide
 ### Basic Features
 * [Embed Link](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/Embed-Link)

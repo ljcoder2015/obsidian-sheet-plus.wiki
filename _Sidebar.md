@@ -8,6 +8,9 @@
 ### Paid feature
 * [How to embed chart link.](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-embed-chart-link.)
 * [How to Import and Export](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-Import-and-Export)
+### Tips
+* [How can I view a spreadsheet in Canvas?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-can-I-view-a-spreadsheet-in-Canvas%3F)
+
 ## Road Map
 - [x] import
     - [x] import text

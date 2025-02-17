@@ -13,16 +13,6 @@
 * [How can I view a spreadsheet in Canvas?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-can-I-view-a-spreadsheet-in-Canvas%3F)
 
 ## Road Map
-- [x] import
-    - [x] import text
-    - [x] import image
-    - [x] import data validation
-    - [ ] import hyperlink
-- [x] export
-    - [x] export text
-    - [x] export image
-    - [x] export data validation
-    - [ ] export hyperlink
 - [ ] link obsidian file
     - [ ] link obsidian file
     - [ ] embed obsidian file

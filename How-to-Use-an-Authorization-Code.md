@@ -1,18 +1,18 @@
-### 1. [Purchase Authorization Code](https://ko-fi.com/s/353d33a2dd)
+## 1. [Purchase Authorization Code](https://ko-fi.com/s/353d33a2dd)
 
 ![image](https://github.com/user-attachments/assets/3be31598-fbc2-4d50-b257-6f9250f6cf68)
 
 
 
 
-### 2. Check the Authorization Code in Your Email
+## 2. Check the Authorization Code in Your Email
 
 After a successful purchase, the system will automatically send the activation code to your email.
 
 ![image](https://github.com/user-attachments/assets/d3533961-2506-4669-ab66-d43b2d20579e)
 
 
-### 3. Enter the Authorization Code to Activate Features
+## 3. Enter the Authorization Code to Activate Features
 
 Enter the Authorization Code in the Plugin Settings Page of Obsidian to Activate Features
 
@@ -21,7 +21,7 @@ Enter the Authorization Code in the Plugin Settings Page of Obsidian to Activate
 
 
 
-### Frequently Asked Questions
+## Frequently Asked Questions
 
 #### 1. How long will it take to receive the authorization code after purchase?
 

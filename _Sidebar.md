@@ -12,9 +12,3 @@
 * [How to Import and Export](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-Import-and-Export)
 ### Tips
 * [How can I view a spreadsheet in Canvas?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-can-I-view-a-spreadsheet-in-Canvas%3F)
-
-## Road Map
-- [ ] link obsidian file
-    - [ ] link obsidian file
-    - [ ] embed obsidian file
-- [ ] dark mode

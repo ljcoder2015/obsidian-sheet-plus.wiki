@@ -28,6 +28,15 @@ Unlock more advanced features after purchasing an authorization code
 |Comment|✔︎|✔︎|
 |Chart|✔︎|✔︎|
 
-## User Guide
+### Basic Features
+* [How to install](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-install)
+* [Embed Link](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/Embed-Link)
+* [How to Create a Chart in Sheet](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-Create-a-Chart-in-Sheet)
+* [Mobile rendering mode switch](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/Mobile-rendering-mode-switch)
+* [How to insert an Obsidian file link in spreadsheet](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-insert-an-Obsidian-file-link-in-spreadsheet)
+### Paid feature
+* [How to embed chart link.](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-embed-chart-link.)
+* [How to Import and Export](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-Import-and-Export)
+### Tips
+* [How can I view a spreadsheet in Canvas?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-can-I-view-a-spreadsheet-in-Canvas%3F)
 
-- [User Guide](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/User-Guide)

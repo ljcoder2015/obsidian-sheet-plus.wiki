@@ -10,6 +10,7 @@
 * [Mobile rendering mode switch](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/Mobile-rendering-mode-switch)
 * [How to insert an Obsidian file link in spreadsheet](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-insert-an-Obsidian-file-link-in-spreadsheet)
 * [How to switch to dark-mode](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-switch-to-dark-mode)
+* [How to set number format local](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-set-number-format-local)
 ### Paid feature
 * [How to embed chart link.](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-embed-chart-link.)
 * [How to Import and Export](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-Import-and-Export)

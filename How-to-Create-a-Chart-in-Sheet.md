@@ -21,8 +21,4 @@ The bar chart rendered based on the example data is as follows.
     - Go to the **Chart Management** tab on the Ribbon.
     - Choose the chart type you want (e.g., **Line Chart**, or **Bar Chart**).
 
-    <img width="1370" alt="image" src="https://github.com/user-attachments/assets/17f2db6c-7477-479e-8f90-61f35e20a73d" />
-
-    - Customize the Chart: Add titles, theme as needed.
-    - Click submit button, Sheet will automatically generate the chart based on the selected data.
-    <img width="1378" alt="image" src="https://github.com/user-attachments/assets/f91ba28c-fda6-48ae-8970-b04a7588a0f9" />
+![charts](https://github.com/user-attachments/assets/2b77628e-bb9c-4356-adf4-3bfe498a426b)

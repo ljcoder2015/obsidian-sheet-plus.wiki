@@ -15,5 +15,6 @@
 * [How to insert an Obsidian file link in spreadsheet](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-insert-an-Obsidian-file-link-in-spreadsheet)
 * [How to switch to dark-mode](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-switch-to-dark-mode)
 * [How to set number format local](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-to-set-number-format-local)
+* [What is Big Sheet?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/What-is-Big-Sheet%3F)
 ### Tips
 * [How can I view a spreadsheet in Canvas?](https://github.com/ljcoder2015/obsidian-sheet-plus/wiki/How-can-I-view-a-spreadsheet-in-Canvas%3F)
